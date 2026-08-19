@@ -113,10 +113,7 @@ Food-Delivery-Analytics/
 │   └── food-delivery-analytics-dashboard.html
 │
 ├── Dataset/
-│   └── food_delivery_analytics_cleaned.csv
-│
-└── Screenshots/
-    └── dashboard-preview.png
+    └── food_delivery_analytics_cleaned.csv
 ```
 
 ## 🚀 How to Use
